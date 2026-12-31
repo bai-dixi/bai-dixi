@@ -6,6 +6,12 @@
 
 ---
 
+## 关于我
+
+- 2027 届 · 统计学本科 · 求职方向：软件开发 / 软件测试
+- 主力 Python；做过 Java 全栈（Spring Boot + Vue 3）与数据采集自动化
+- 日常用 Claude Code / Codex CLI 等 Agent 工具辅助开发与验证
+
 ## 项目
 
 ### [local-first-agent](https://github.com/bai-dixi/local-first-agent) · 个人 AI 自动化工作台
@@ -36,9 +42,8 @@ Spring Boot + Vue 3 全栈；状态机流转、JWT 鉴权、7 张表 / 11 项接
 
 ## 技术栈
 
-Python · Java · JavaScript · Shell · SQL（SQLite / MySQL）
-
-MCP · Prompt Engineering · Function Calling · 上下文工程
+- **语言**：Python（主力）· Java · JavaScript · Shell · SQL（SQLite / MySQL）
+- **AI 工程**：MCP · Prompt Engineering · Function Calling · 上下文工程
 
 ---
 
